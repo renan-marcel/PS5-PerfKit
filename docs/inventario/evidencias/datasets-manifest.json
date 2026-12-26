@@ -1,0 +1,311 @@
+{
+  "schema": "ps5-perfkit-base-evidence-manifest-1",
+  "note": "Real preserved benchmark artifacts verified with PS5_VulkanTemplate/rust/tools/bench.py (147/147 PASS). Original files remain preserved untouched at their recorded paths.",
+  "benchmark_datasets": [
+    {
+      "id": "ps5_scenarios_67",
+      "description": "PS5 Fat (RADV NAVI21) 67-scenario benchmark (commit 0929a32f)",
+      "path": "C:\\Dev\\output\\scen\\ps5",
+      "schema": [
+        "ps5vk-benchmark-2"
+      ],
+      "json_count": 67,
+      "csv_count": 67,
+      "system": [
+        "PS5"
+      ],
+      "gpu": [
+        "PlayStation 5 GPU (RADV NAVI21)"
+      ],
+      "driver": [
+        "0x6802000"
+      ],
+      "vulkan": [
+        "1.4.354"
+      ],
+      "console": [
+        "null"
+      ],
+      "screen": [
+        "3840x2160"
+      ],
+      "protocols": [
+        "0+64x3",
+        "120+600x3"
+      ],
+      "commits": [
+        "0929a32fd1736d1b75f7fb6fe5bf589629cf8e03"
+      ],
+      "layers": [
+        "675639157d5baffec6535c0076365dad257dd6f0"
+      ],
+      "bench_py_verified": true,
+      "dataset_tree_sha256": "fb7e32613b7c75e9effaac490e94695571ebc2ea1a7a8c9377e83202d5f51148"
+    },
+    {
+      "id": "ps5_15min_soak",
+      "description": "PS5 Fat FW 13.60 15-min 54k-frame Balanced with rays soak (commit f9a32cd0)",
+      "path": "C:\\Dev\\output\\scen\\ps5-15min",
+      "schema": [
+        "ps5vk-benchmark-2"
+      ],
+      "json_count": 1,
+      "csv_count": 1,
+      "system": [
+        "PS5"
+      ],
+      "gpu": [
+        "PlayStation 5 GPU (RADV NAVI21)"
+      ],
+      "driver": [
+        "0x6802000"
+      ],
+      "vulkan": [
+        "1.4.354"
+      ],
+      "console": [
+        "{\"firmware\": \"13.60\", \"model\": \"fat\"}"
+      ],
+      "screen": [
+        "3840x2160"
+      ],
+      "protocols": [
+        "0+54000x1"
+      ],
+      "commits": [
+        "f9a32cd0aa992ff6a86fdcab1ce5206a2dc2327e"
+      ],
+      "layers": [
+        "675639157d5baffec6535c0076365dad257dd6f0"
+      ],
+      "bench_py_verified": true,
+      "dataset_tree_sha256": "9e7489e372292e83d7d9f9f8fb76762ae062e59a82741a16156f96efe09a6e7b"
+    },
+    {
+      "id": "ps5_reopen_50x",
+      "description": "PS5 Fat FW 13.60 50x reopen Extreme leak test (commit f9a32cd0)",
+      "path": "C:\\Dev\\output\\scen\\ps5-reopen",
+      "schema": [
+        "ps5vk-benchmark-2"
+      ],
+      "json_count": 1,
+      "csv_count": 1,
+      "system": [
+        "PS5"
+      ],
+      "gpu": [
+        "PlayStation 5 GPU (RADV NAVI21)"
+      ],
+      "driver": [
+        "0x6802000"
+      ],
+      "vulkan": [
+        "1.4.354"
+      ],
+      "console": [
+        "{\"firmware\": \"13.60\", \"model\": \"fat\"}"
+      ],
+      "screen": [
+        "3840x2160"
+      ],
+      "protocols": [
+        "0+10x50"
+      ],
+      "commits": [
+        "f9a32cd0aa992ff6a86fdcab1ce5206a2dc2327e"
+      ],
+      "layers": [
+        "675639157d5baffec6535c0076365dad257dd6f0"
+      ],
+      "bench_py_verified": true,
+      "dataset_tree_sha256": "639b299569d4eb832a12360ac79f7c778df6f2b0ec93696d180d1013ad80f119"
+    },
+    {
+      "id": "pc_short_67",
+      "description": "PC llvmpipe 67-scenario short benchmark (commit 733db8c4)",
+      "path": "C:\\Dev\\output\\scen\\short\\benchmarks",
+      "schema": [
+        "ps5vk-benchmark-2"
+      ],
+      "json_count": 67,
+      "csv_count": 67,
+      "system": [
+        "PC"
+      ],
+      "gpu": [
+        "llvmpipe (LLVM 19.1.7, 256 bits)"
+      ],
+      "driver": [
+        "0x1"
+      ],
+      "vulkan": [
+        "1.4.305"
+      ],
+      "console": [
+        "null"
+      ],
+      "screen": [
+        "1920x1080"
+      ],
+      "protocols": [
+        "0+64x3",
+        "2+6x3"
+      ],
+      "commits": [
+        "733db8c46b256aaea6aad97d9533daa597163af7"
+      ],
+      "layers": [
+        "675639157d5baffec6535c0076365dad257dd6f0"
+      ],
+      "bench_py_verified": true,
+      "dataset_tree_sha256": "e795214dee333c7e468a9dc583052a6cb4320a54b33050ffb441f82b72f45955"
+    },
+    {
+      "id": "pc_reopen_10",
+      "description": "PC llvmpipe 10-scenario reopen test (commit 733db8c4)",
+      "path": "C:\\Dev\\output\\scen\\reopen\\benchmarks",
+      "schema": [
+        "ps5vk-benchmark-2"
+      ],
+      "json_count": 10,
+      "csv_count": 10,
+      "system": [
+        "PC"
+      ],
+      "gpu": [
+        "llvmpipe (LLVM 19.1.7, 256 bits)"
+      ],
+      "driver": [
+        "0x1"
+      ],
+      "vulkan": [
+        "1.4.305"
+      ],
+      "console": [
+        "null"
+      ],
+      "screen": [
+        "1920x1080"
+      ],
+      "protocols": [
+        "0+1x50"
+      ],
+      "commits": [
+        "733db8c46b256aaea6aad97d9533daa597163af7"
+      ],
+      "layers": [
+        "675639157d5baffec6535c0076365dad257dd6f0"
+      ],
+      "bench_py_verified": true,
+      "dataset_tree_sha256": "6926766dd9d254b8b13bd60227303d588309da447cc90aa61f7db09dcbf028d7"
+    },
+    {
+      "id": "pc_host_shadowmapping",
+      "description": "PC llvmpipe single shadowmapping benchmark (commit fd7a4b1e)",
+      "path": "C:\\Dev\\output\\bg\\tpl-host\\benchmarks",
+      "schema": [
+        "ps5vk-benchmark-2"
+      ],
+      "json_count": 1,
+      "csv_count": 1,
+      "system": [
+        "PC"
+      ],
+      "gpu": [
+        "llvmpipe (LLVM 19.1.7, 256 bits)"
+      ],
+      "driver": [
+        "0x1"
+      ],
+      "vulkan": [
+        "1.4.305"
+      ],
+      "console": [
+        "null"
+      ],
+      "screen": [
+        "1920x1080"
+      ],
+      "protocols": [
+        "3+12x2"
+      ],
+      "commits": [
+        "fd7a4b1ed66e5935766fb5645ef202d8e961cb3e"
+      ],
+      "layers": [
+        "675639157d5baffec6535c0076365dad257dd6f0"
+      ],
+      "bench_py_verified": true,
+      "dataset_tree_sha256": "c167fbe2ad94b78cdcaf806d042a54347fd50cfd81b78c250017423f0775797a"
+    }
+  ],
+  "payload_sdk_hardware_evidence": [
+    {
+      "name": "memory-info-2026-12-23",
+      "path": "C:\\Dev\\PS5_PayloadSDK\\platform\\evidence\\memory-info-2026-12-23",
+      "files": [
+        "check.py",
+        "payload.txt",
+        "probe.c",
+        "title.txt"
+      ],
+      "check_py_verified": true,
+      "tree_sha256": "16d03e361d546844a7a71fd07fc1da3783140dc6f33428817c85220b5676fa61"
+    },
+    {
+      "name": "probe-2026-09-25",
+      "path": "C:\\Dev\\PS5_PayloadSDK\\platform\\evidence\\probe-2026-09-25",
+      "files": [
+        "base.txt",
+        "check.py",
+        "jit.txt",
+        "large.txt"
+      ],
+      "check_py_verified": true,
+      "tree_sha256": "abce1a576561cb4eae0684de4d6567ce757ea42d5c0cde786fa75b115f9d5e89"
+    },
+    {
+      "name": "probe-2026-09-25-huge",
+      "path": "C:\\Dev\\PS5_PayloadSDK\\platform\\evidence\\probe-2026-09-25-huge",
+      "files": [
+        "check.py",
+        "full.txt",
+        "reserve-refused.txt",
+        "survey.txt"
+      ],
+      "check_py_verified": true,
+      "tree_sha256": "b8585a02d347217ebeb0e042502f31b12a8640636e089eb0189cf87b6d17dd74"
+    },
+    {
+      "name": "probe-2026-09-26-files",
+      "path": "C:\\Dev\\PS5_PayloadSDK\\platform\\evidence\\probe-2026-09-26-files",
+      "files": [
+        "check.py",
+        "files.txt"
+      ],
+      "check_py_verified": true,
+      "tree_sha256": "b015f3b0b002e05f6a2d129148603f98c6acb91071b6a2d5e38255955ea82760"
+    },
+    {
+      "name": "probe-2026-09-26-threads",
+      "path": "C:\\Dev\\PS5_PayloadSDK\\platform\\evidence\\probe-2026-09-26-threads",
+      "files": [
+        "check.py",
+        "threads.txt"
+      ],
+      "check_py_verified": true,
+      "tree_sha256": "8694a4ee31e5e7ff75a3d10721339b504df99f6de15df3f498a0a88b142943e3"
+    },
+    {
+      "name": "probe-2026-12-23-payload",
+      "path": "C:\\Dev\\PS5_PayloadSDK\\platform\\evidence\\probe-2026-12-23-payload",
+      "files": [
+        "check.py",
+        "payload.txt",
+        "probe.c"
+      ],
+      "check_py_verified": true,
+      "tree_sha256": "da1bcddbfd6319e84175523a47ab232c519dc44530ea29ebfa38e844984a14ae"
+    }
+  ]
+}
