@@ -90,6 +90,8 @@ uint32_t perfkit_compile_mode(void);
 int32_t perfkit_set_mode(uint32_t mode);
 uint32_t perfkit_get_mode(void);
 int32_t perfkit_record_scope(uint32_t scope_id, uint64_t start_ns, uint64_t end_ns, uint32_t thread_id);
+uint64_t perfkit_scope_begin(uint32_t scope_id, uint32_t thread_id, uint64_t now_ns);
+int32_t perfkit_scope_end(uint32_t scope_id, uint32_t thread_id, uint64_t start_ns, uint64_t end_ns);
 int32_t perfkit_add_counter(uint32_t counter_id, uint64_t delta);
 int32_t perfkit_get_counter(uint32_t counter_id, uint64_t *out_value);
 uint64_t perfkit_dropped_events(void);
@@ -98,6 +100,33 @@ int32_t perfkit_query_capabilities(uint32_t target, perfkit_platform_capabilitie
 
 #ifdef __cplusplus
 }
+
+namespace perfkit {
+class ScopedZone {
+public:
+    using ClockFn = uint64_t (*)();
+    ScopedZone(uint32_t scope_id, uint32_t thread_id, ClockFn clock_fn) noexcept
+        : scope_id_(scope_id),
+          thread_id_(thread_id),
+          clock_fn_(clock_fn),
+          start_ns_(clock_fn ? perfkit_scope_begin(scope_id, thread_id, clock_fn()) : 0) {}
+
+    ScopedZone(const ScopedZone &) = delete;
+    ScopedZone &operator=(const ScopedZone &) = delete;
+
+    ~ScopedZone() noexcept {
+        if (clock_fn_) {
+            (void)perfkit_scope_end(scope_id_, thread_id_, start_ns_, clock_fn_());
+        }
+    }
+
+private:
+    uint32_t scope_id_;
+    uint32_t thread_id_;
+    ClockFn clock_fn_;
+    uint64_t start_ns_;
+};
+} // namespace perfkit
 #endif
 
 #endif /* PERFKIT_H */

@@ -11,6 +11,8 @@
 
 #![no_std]
 
+pub mod cpu;
+
 use core::cell::UnsafeCell;
 use core::mem::{align_of, size_of};
 use core::sync::atomic::{AtomicBool, AtomicU8, AtomicU64, AtomicUsize, Ordering};

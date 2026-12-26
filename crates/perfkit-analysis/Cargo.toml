@@ -8,7 +8,9 @@ publish.workspace = true
 license = "MIT OR Apache-2.0"
 
 [dependencies]
+perfkit-clock = { path = "../perfkit-clock", default-features = false }
 perfkit-protocol = { path = "../perfkit-protocol" }
+perfkit-trace = { path = "../perfkit-trace" }
 serde = { version = "1", features = ["derive"] }
 
 [dev-dependencies]
