@@ -1,0 +1,29 @@
+[package]
+name = "perfkit-ffi"
+description = "Optional no_std C11/C++20 ABI surface for PS5-PerfKit"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "MIT OR Apache-2.0"
+
+[lib]
+crate-type = ["rlib", "staticlib"]
+
+[features]
+default = ["c-abi", "mode-light", "std"]
+# Disable `c-abi` to omit all exported `perfkit_*` C symbols.
+c-abi = []
+# Host std runtime (disable with `--no-default-features` for pure no_std console builds).
+std = []
+# Enable minimal aborting panic handler for standalone no_std staticlib builds (e.g. PS5 C/C++).
+panic-handler = []
+mode-off = ["perfkit-core/mode-off"]
+mode-light = ["perfkit-core/mode-light"]
+mode-full = ["perfkit-core/mode-full"]
+
+[dependencies]
+perfkit-core = { path = "../perfkit-core", default-features = false }
+
+[lints]
+workspace = true

@@ -1,0 +1,25 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/perfkit-core",
+    "crates/perfkit-ffi",
+    "adapters/host",
+    "adapters/ps5-platform",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+all = "warn"
+
+[profile.release]
+panic = "abort"
+lto = true
+codegen-units = 1

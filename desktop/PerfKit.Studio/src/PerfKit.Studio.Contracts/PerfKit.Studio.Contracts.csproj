@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>PerfKit.Studio.Contracts</AssemblyName>
+    <RootNamespace>PerfKit.Studio.Contracts</RootNamespace>
+  </PropertyGroup>
+</Project>
