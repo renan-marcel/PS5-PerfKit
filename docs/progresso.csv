@@ -7,7 +7,7 @@ ordem,id,tema,dependencias,especialista,host,ps5,sha,pr,evidencia,bloqueio,proxi
 05,TRACE,runtime,"DATA",ps5-cpu,pendente,pendente,,,,,
 06,CPU,cpu-profiler,"TRACE",ps5-cpu,pendente,pendente,,,,,
 07,GPU,gpu-profiler,"TRACE",ps5-gpu,pendente,pendente,,,,,
-08,PACE,frame-pacing,"IMPORT",ps5-qa,pendente,pendente,,,,,
+08,PACE,frame-pacing,"IMPORT",ps5-qa,aprovado,pendente,feature/perf-frame-pacing,"PR pendente (PS5-PerfKit: feature/perf-frame-pacing)","perfkit-analysis::pacing 3/3 (30/40/60/90/120 FPS sinteticos, cadencia 40@60Hz desigual, pico isolado/microstutter, guarda de tamanho minimo para p95/p99/p99.9, soak real PS5 54k quadros) + docs/arquitetura/08-PACE-frame-pacing.md + check_licenses PASS","Validacao fisica no PS5 pendente (apresentacao rotulada api_return_only)","11-AB (feature/perf-comparacao)"
 09,MEM,memory-analyzer,"TRACE",ps5-memory,pendente,pendente,,,,,
 10,FREEZE,freeze-analyzer,"CPU,GPU",ps5-stability,pendente,pendente,,,,,
 11,AB,comparacao,"PACE",ps5-qa,pendente,pendente,,,,,

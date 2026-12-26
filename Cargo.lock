@@ -110,6 +110,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "perfkit-analysis"
+version = "0.1.0"
+dependencies = [
+ "perfkit-benchmark",
+ "perfkit-protocol",
+ "serde",
+]
+
+[[package]]
 name = "perfkit-benchmark"
 version = "0.1.0"
 dependencies = [
