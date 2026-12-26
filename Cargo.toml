@@ -10,6 +10,7 @@ members = [
     "crates/perfkit-ffi",
     "adapters/host",
     "adapters/ps5-platform",
+    "adapters/ps5-vulkan",
     "tools/perfkit-cli",
 ]
 
