@@ -1,0 +1,43 @@
+{
+  "schema_version": "perfkit-session-1",
+  "synthetic": true,
+  "session_id": "synth-partial-002",
+  "build_id": "synth-build-b",
+  "commit_sha": null,
+  "sdk_sha": null,
+  "vulkan_sha": null,
+  "firmware": null,
+  "hardware": "Synthetic Partial Device",
+  "hardware_confirmed": false,
+  "driver": "0x0",
+  "clock_source": "simulated",
+  "clock_frequency_hz": null,
+  "clock_domain": "simulated_ns",
+  "resolution": [1280, 720],
+  "render_scale": null,
+  "graphics_settings": {},
+  "scenario": "synthetic_partial",
+  "load": "",
+  "seed": null,
+  "warmup_frames": 2,
+  "measured_frames": 10,
+  "repeats": 2,
+  "instrumentation_mode": "FULL",
+  "instrumentation_overhead_ns": null,
+  "dropped_events": 3,
+  "complete": false,
+  "omitted_reason": null,
+  "failure_reason": "simulated_interruption",
+  "series": [],
+  "events": [
+    {
+      "kind": "future_vendor_marker",
+      "timestamp_ns": 5000,
+      "duration_ns": null,
+      "thread_id": 1,
+      "frame_index": 0,
+      "clock_domain": "simulated_ns",
+      "attributes": { "opaque_payload": 99 }
+    }
+  ]
+}
