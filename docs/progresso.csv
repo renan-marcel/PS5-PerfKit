@@ -1,7 +1,7 @@
 ordem,id,tema,dependencias,especialista,host,ps5,sha,pr,evidencia,bloqueio,proximo_passo
 01,BASE,inventario,"—",ps5-architect,aprovado,pendente,feature/perf-inventario,"PR pendente (PS5-PerfKit: feature/perf-inventario)","docs/inventario/01-BASE-inventario.md; docs/inventario/evidencias/datasets-manifest.json; 6/6 PayloadSDK reports+6/6 evidence; 83/83 PS5_Vulkan; 143/143 Template Rust; 147/147 bench.py","Validacao fisica no PS5 pendente de hardware","02-CORE (feature/perf-monorepo)"
 02,CORE,monorepo,"BASE",ps5-architect,aprovado,pendente,feature/perf-monorepo,"PR pendente (PS5-PerfKit: feature/perf-monorepo)","cargo test 8/8 + mode-off 5/5 + x86_64-unknown-freebsd no_std + MSVC C11/C++20 PASS + disabled-ABI symbol absent + .NET 10 Avalonia 3/3 + check_licenses PASS","Validacao fisica no PS5 pendente de hardware","CORE-CLOCK (feature/perf-clock)"
-02a,CORE-CLOCK,clock,"CORE",ps5-cpu,pendente,pendente,,,,,
+02a,CORE-CLOCK,clock,"CORE",ps5-cpu,aprovado,pendente,feature/perf-clock,"PR pendente (PS5-PerfKit: feature/perf-clock)","perfkit-clock 5/5 + FreeBSD no_std check + clock_bench host (p50=43ns/read, dropped=0) + docs/arquitetura/CORE-CLOCK-design.md + check_licenses PASS","Validacao fisica no PS5 pendente (monotonicidade cross-core e frequencia real)","03-DATA (feature/perf-contrato-dados)"
 03,DATA,contrato-dados,"CORE",ps5-architect,pendente,pendente,,,,,
 04,IMPORT,importador-vulkan,"DATA",ps5-qa,pendente,pendente,,,,,
 05,TRACE,runtime,"DATA",ps5-cpu,pendente,pendente,,,,,

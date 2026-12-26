@@ -17,6 +17,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "perfkit-clock"
+version = "0.1.0"
+dependencies = [
+ "perfkit-core",
+]
+
+[[package]]
 name = "perfkit-core"
 version = "0.1.0"
 
