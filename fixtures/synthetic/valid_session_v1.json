@@ -1,0 +1,101 @@
+{
+  "schema_version": "perfkit-session-1",
+  "synthetic": true,
+  "session_id": "synth-sess-001",
+  "build_id": "synth-build-a",
+  "commit_sha": "0000000000000000000000000000000000000001",
+  "sdk_sha": "6283b8bdb73b3c3ba10a923955ea14b83b93235e",
+  "vulkan_sha": "675639157d5baffec6535c0076365dad257dd6f0",
+  "firmware": "13.60-synthetic",
+  "hardware": "Synthetic Reference Device",
+  "hardware_confirmed": false,
+  "driver": "0x1",
+  "clock_source": "simulated",
+  "clock_frequency_hz": 1000000000,
+  "clock_domain": "simulated_ns",
+  "resolution": [1920, 1080],
+  "render_scale": 1.0,
+  "graphics_settings": {
+    "preset": "balanced"
+  },
+  "scenario": "synthetic_scene",
+  "load": "default",
+  "seed": 42,
+  "warmup_frames": 1,
+  "measured_frames": 2,
+  "repeats": 1,
+  "instrumentation_mode": "LIGHT",
+  "instrumentation_overhead_ns": 120,
+  "dropped_events": 0,
+  "complete": true,
+  "omitted_reason": null,
+  "failure_reason": null,
+  "series": [
+    {
+      "repetition": 0,
+      "mode": "default",
+      "create_ns": 4500000,
+      "passes": [
+        { "name": "geometry", "width": 1920, "height": 1080 },
+        { "name": "screen", "width": 1920, "height": 1080 }
+      ],
+      "memory": {
+        "current_bytes": 67108864,
+        "peak_bytes": 75497472,
+        "allocations": 24,
+        "direct_total_bytes": null,
+        "direct_free_bytes": null,
+        "flexible_available_bytes": null
+      },
+      "counters": {
+        "draws": 120
+      },
+      "frames": [
+        {
+          "frame_index": 0,
+          "measured": false,
+          "phase": "warmup",
+          "interval_ns": null,
+          "cpu_ns": 1200000,
+          "gpu_ns": 5100000,
+          "wait_ns": 10000000,
+          "present_ns": 15000,
+          "pass_ns": [3000000, 2100000]
+        },
+        {
+          "frame_index": 1,
+          "measured": true,
+          "phase": "measured",
+          "interval_ns": 16666667,
+          "cpu_ns": 1150000,
+          "gpu_ns": null,
+          "wait_ns": 15400000,
+          "present_ns": 12000,
+          "pass_ns": null
+        },
+        {
+          "frame_index": 2,
+          "measured": true,
+          "phase": "measured",
+          "interval_ns": 16666667,
+          "cpu_ns": 1180000,
+          "gpu_ns": 4950000,
+          "wait_ns": 15380000,
+          "present_ns": 11000,
+          "pass_ns": [2900000, 2050000]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "cpu_scope",
+      "timestamp_ns": 1000,
+      "duration_ns": 450,
+      "thread_id": 0,
+      "frame_index": 1,
+      "clock_domain": "simulated_ns",
+      "attributes": { "name": "update" }
+    }
+  ]
+}

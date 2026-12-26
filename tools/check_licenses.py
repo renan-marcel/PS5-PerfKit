@@ -31,6 +31,7 @@ PERMISSIVE_ALLOWED_DEPS = {
     "ISC",
     "Zlib",
     "Unicode-3.0",
+    "(MIT OR Apache-2.0) AND Unicode-3.0",
     "Unlicense OR MIT",
     "MIT OR Unlicense",
     "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
