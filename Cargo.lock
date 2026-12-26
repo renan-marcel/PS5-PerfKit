@@ -114,7 +114,9 @@ name = "perfkit-analysis"
 version = "0.1.0"
 dependencies = [
  "perfkit-benchmark",
+ "perfkit-clock",
  "perfkit-protocol",
+ "perfkit-trace",
  "serde",
 ]
 

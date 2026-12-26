@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Statistical analysis engine for PS5-PerfKit.
 //!
-//! Houses the canonical implementations of Frame Pacing analysis (`pacing`) and
-//! A/B regression comparison (`ab`). Performance Studio (.NET 10) consumes these
-//! outputs without duplicating estimators.
+//! Houses canonical implementations of CPU profiling (`cpu`), Frame Pacing (`pacing`),
+//! and A/B regression comparison (`ab`).
 
 pub mod ab;
+pub mod cpu;
 pub mod pacing;

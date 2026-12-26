@@ -74,6 +74,21 @@ mod exports {
     }
 
     #[unsafe(no_mangle)]
+    pub extern "C" fn perfkit_scope_begin(_scope_id: u32, _thread_id: u32, now_ns: u64) -> u64 {
+        now_ns
+    }
+
+    #[unsafe(no_mangle)]
+    pub extern "C" fn perfkit_scope_end(
+        scope_id: u32,
+        thread_id: u32,
+        start_ns: u64,
+        end_ns: u64,
+    ) -> i32 {
+        perfkit_record_scope(scope_id, start_ns, end_ns, thread_id)
+    }
+
+    #[unsafe(no_mangle)]
     pub extern "C" fn perfkit_add_counter(counter_id: u32, delta: u64) -> i32 {
         if GLOBAL.mode() == InstrumentationMode::Off {
             return StatusCode::Disabled as i32;
