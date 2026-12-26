@@ -1,0 +1,18 @@
+[package]
+name = "perfkit-benchmark"
+description = "Clean-room host importer and collision-free catalog for ps5vk-benchmark-2 JSON/CSV benchmarks"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+csv = "1"
+perfkit-protocol = { path = "../perfkit-protocol" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[lints]
+workspace = true
