@@ -1,0 +1,17 @@
+[package]
+name = "perfkit-cli"
+description = "Host CLI generating verified Frame Pacing and A/B reports from imported ps5vk-benchmark-2 datasets"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+perfkit-analysis = { path = "../../crates/perfkit-analysis" }
+perfkit-benchmark = { path = "../../crates/perfkit-benchmark" }
+perfkit-protocol = { path = "../../crates/perfkit-protocol" }
+serde_json = "1"
+
+[lints]
+workspace = true
