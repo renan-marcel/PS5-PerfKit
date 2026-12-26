@@ -2,6 +2,7 @@
 resolver = "3"
 members = [
     "crates/perfkit-core",
+    "crates/perfkit-clock",
     "crates/perfkit-ffi",
     "adapters/host",
     "adapters/ps5-platform",
