@@ -9,6 +9,7 @@ members = [
     "crates/perfkit-ffi",
     "adapters/host",
     "adapters/ps5-platform",
+    "tools/perfkit-cli",
 ]
 
 [workspace.package]
