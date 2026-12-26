@@ -1,0 +1,26 @@
+# Rust / Cargo
+/target/
+**/target/
+
+# C / C++ test build outputs
+tests/ffi-c/build/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.a
+
+# .NET
+desktop/**/bin/
+desktop/**/obj/
+.vs/
+
+# Python
+**/__pycache__/
+*.pyc
+
+# Local generated outputs
+/out/
+/scratch/
+.env

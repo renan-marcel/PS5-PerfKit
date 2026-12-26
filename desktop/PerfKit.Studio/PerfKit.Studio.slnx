@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PerfKit.Studio.Contracts/PerfKit.Studio.Contracts.csproj" />
+    <Project Path="src/PerfKit.Studio/PerfKit.Studio.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PerfKit.Studio.Tests/PerfKit.Studio.Tests.csproj" />
+  </Folder>
+</Solution>

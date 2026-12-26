@@ -1,0 +1,20 @@
+[package]
+name = "perfkit-core"
+description = "Independent no_std core types, OFF/LIGHT/FULL instrumentation modes, and zero-alloc buffers for PS5-PerfKit"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "MIT OR Apache-2.0"
+
+[features]
+default = ["mode-light"]
+alloc = []
+# Compile-time instrumentation ceiling. When `mode-off` is selected without
+# `mode-light` or `mode-full`, macros compile to no-ops and never evaluate arguments.
+mode-off = []
+mode-light = []
+mode-full = ["mode-light"]
+
+[lints]
+workspace = true
