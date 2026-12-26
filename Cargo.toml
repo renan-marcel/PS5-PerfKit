@@ -4,6 +4,7 @@ members = [
     "crates/perfkit-core",
     "crates/perfkit-clock",
     "crates/perfkit-protocol",
+    "crates/perfkit-trace",
     "crates/perfkit-benchmark",
     "crates/perfkit-analysis",
     "crates/perfkit-ffi",

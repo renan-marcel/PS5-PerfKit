@@ -1,0 +1,18 @@
+[package]
+name = "perfkit-trace"
+description = "Lock-free no_std per-producer SPSC tracing runtime with static name dictionary, summary/full/off modes, and declared drop accounting"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+perfkit-clock = { path = "../perfkit-clock", default-features = false }
+perfkit-core = { path = "../perfkit-core", default-features = false }
+
+[dev-dependencies]
+perfkit-clock = { path = "../perfkit-clock", features = ["std"] }
+
+[lints]
+workspace = true
