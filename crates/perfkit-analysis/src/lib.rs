@@ -6,5 +6,6 @@
 
 pub mod ab;
 pub mod cpu;
+pub mod freeze;
 pub mod memory;
 pub mod pacing;
