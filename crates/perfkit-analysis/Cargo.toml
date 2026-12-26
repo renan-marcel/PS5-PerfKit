@@ -1,0 +1,18 @@
+[package]
+name = "perfkit-analysis"
+description = "Frame pacing analyzer and A/B statistical comparator for PS5-PerfKit"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+perfkit-protocol = { path = "../perfkit-protocol" }
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+perfkit-benchmark = { path = "../perfkit-benchmark" }
+
+[lints]
+workspace = true
