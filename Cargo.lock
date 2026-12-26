@@ -110,6 +110,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "perfkit-adapter-ps5-vulkan"
+version = "0.1.0"
+dependencies = [
+ "perfkit-core",
+ "perfkit-trace",
+]
+
+[[package]]
 name = "perfkit-analysis"
 version = "0.1.0"
 dependencies = [

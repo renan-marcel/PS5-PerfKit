@@ -1,0 +1,15 @@
+[package]
+name = "perfkit-adapter-ps5-vulkan"
+description = "GPL-3.0-or-later isolated no_std GPU profiling adapter contract for PS5_Vulkan (Timestamps, Counters, Device::memory)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "GPL-3.0-or-later"
+
+[dependencies]
+perfkit-core = { path = "../../crates/perfkit-core", default-features = false }
+perfkit-trace = { path = "../../crates/perfkit-trace" }
+
+[lints]
+workspace = true
