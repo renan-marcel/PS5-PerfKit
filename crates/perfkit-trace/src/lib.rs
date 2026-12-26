@@ -13,6 +13,7 @@
 
 pub mod cpu;
 pub mod gpu;
+pub mod memory;
 
 use core::cell::UnsafeCell;
 use core::mem::{align_of, size_of};

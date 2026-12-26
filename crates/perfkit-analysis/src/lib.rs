@@ -6,4 +6,5 @@
 
 pub mod ab;
 pub mod cpu;
+pub mod memory;
 pub mod pacing;
