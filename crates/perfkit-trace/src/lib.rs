@@ -12,6 +12,7 @@
 #![no_std]
 
 pub mod cpu;
+pub mod freeze;
 pub mod gpu;
 pub mod memory;
 
